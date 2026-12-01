@@ -336,7 +336,7 @@ Jeder Schritt ist lauffähig, wird getestet und mit Anleitung zum lokalen Test (
 | 6 | Pausentimer | Startet beim Abhaken, ±15 s, stimmt nach Rückkehr in die App. |
 | 7 | Progression | Vorschlag nach §7.4, durch Tests abgesichert. |
 | 8 | Verlauf und Diagramm | Liste, Diagramm (e1RM/Top-Satz), Korrigieren und Löschen von Sessions. |
-| 9 | Deployment | Kostenlos gehostet, installierbar, Anleitung „Zum Home-Bildschirm“. |
+| 9 | Deployment | Kostenlos gehostet, installierbar, Anleitung „Zum Home-Bildschirm“. **Vorgezogen und erledigt am 2026-12-01** auf GitHub Pages (`https://98gtsfyr6n-cloud.github.io/gymlog/`), damit echte Daten ab Schritt 3 gleich an der endgültigen Adresse entstehen. |
 
 ## 10. Risiken und iOS-Grenzen
 
@@ -356,7 +356,7 @@ Jeder Schritt ist lauffähig, wird getestet und mit Anleitung zum lokalen Test (
 - „Alle Sätze am oberen Ende“ meint alle geplanten Arbeitssätze, Aufwärmsätze zählen nicht (§7.4).
 - Die Startwerte für neue Plan-Übungen (Sätze, Wiederholungsbereich) stehen in den Einstellungen (`newExerciseDefaults`), damit im Code nichts fest ist.
 - Beim ersten Start legt die App die Einstellungen mit diesen Anfangswerten an, alle später änderbar: kg, 90 s Pause, 2,5 kg Gewichtsschritt, Wochenstart Montag, neue Übung 3 Sätze à 8–12. Das sind Voreinstellungen und keine festen Werte. Pläne, Übungen und Zuordnungen legt die App nie selbst an.
-- Das Hosting wird erst am Ende entschieden. Hash-Routing und relative Pfade laufen überall.
+- Hosting: GitHub Pages (entschieden am 2026-12-01, mit öffentlichem Repo). Hash-Routing und relative Pfade laufen auf jedem Hoster, ein Umzug wäre also möglich.
 - Die Datenmenge bleibt klein (grob einige tausend Sätze pro Jahr), Dexie reicht ohne Tricks.
 
 ## 12. Offen

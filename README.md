@@ -4,6 +4,12 @@ Eigene Gym-Tracking-App fürs iPhone: Workouts planen, Sätze loggen, Fortschrit
 
 Gebaut wird in Schritten. Entwurf und Reihenfolge stehen in [`docs/superpowers/specs/2026-12-01-gym-app-design.md`](docs/superpowers/specs/2026-12-01-gym-app-design.md), die Umsetzungspläne in `docs/superpowers/plans/`.
 
+## Live-Adresse
+
+Die App läuft auf GitHub Pages: <https://98gtsfyr6n-cloud.github.io/gymlog/>
+
+Öffne sie am iPhone in Safari und füge sie zum Home-Bildschirm hinzu (siehe unten). Dort läuft sie ohne Safari-Leiste und offline.
+
 ## Voraussetzungen
 
 Node.js (getestet mit 26) und npm. Einmalig:
@@ -36,8 +42,8 @@ Im Terminal erscheint eine Zeile `Network: http://192.168.x.x:5173/`. Diese Adre
 
 Dafür braucht das iPhone eine HTTPS-Adresse. Zwei Wege:
 
-1. **Ein Preview-Deployment** bei einem der kostenlosen Hoster. Das richten wir in Schritt 9 gemeinsam ein.
-2. **Tailscale Serve**, wenn Mac und iPhone im selben Tailnet sind:
+1. **Die Live-Adresse** (siehe oben). Jeder Push veröffentlicht dort eine neue Version, siehe „Deployment“.
+2. **Tailscale Serve**, wenn du etwas vor dem Push am iPhone ausprobieren willst und Mac und iPhone im selben Tailnet sind:
    - Tailscale auf dem Mac starten und auf dem iPhone mit demselben Konto anmelden.
    - Einmalig in der Tailscale-Verwaltung (DNS) „HTTPS Certificates“ aktivieren.
    - App bauen:
@@ -70,10 +76,28 @@ Dafür braucht das iPhone eine HTTPS-Adresse. Zwei Wege:
 ## Zum Home-Bildschirm (iPhone)
 
 1. Die Adresse in **Safari** öffnen (nicht in einem In-App-Browser).
-2. Teilen-Symbol → „Zum Home-Bildschirm“ → „Hinzufügen“.
+2. Teilen-Symbol → „Zum Home-Bildschirm“. Ist der Schalter „Als Web-App öffnen“ zu sehen, lass ihn an. Dann „Hinzufügen“.
 3. Die App über das neue Icon starten. Sie läuft dann ohne Safari-Leiste.
 
 Beim ersten Start über HTTPS erscheint „Offline bereit“. Ab dann startet die App auch ohne Netz. Kommt später eine neue Version, erscheint „Neue Version verfügbar“, mit „Neu laden“ wechselst du. Welche Version läuft, steht unter Einstellungen.
+
+## Deployment
+
+Jeder Push auf `main` startet die GitHub Action [`deploy.yml`](.github/workflows/deploy.yml): Tests, Build, Veröffentlichung auf GitHub Pages. Das dauert etwa ein bis zwei Minuten. Schlägt ein Test oder der Build fehl, wird nichts veröffentlicht. In der installierten App erscheint danach „Neue Version verfügbar“.
+
+Letzte Durchläufe ansehen:
+
+```bash
+gh run list --limit 3
+```
+
+Neu veröffentlichen, ohne etwas zu ändern:
+
+```bash
+gh workflow run deploy.yml
+```
+
+Die App nutzt relative Pfade und Hash-Routing, deshalb läuft sie unter `/gymlog/` genauso wie auf einer eigenen Domain. Bei einem Umzug auf einen anderen Hoster ändert sich daran nichts.
 
 ## Einstellungen und Backup testen
 
