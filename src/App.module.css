@@ -1,0 +1,16 @@
+.app {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  max-width: 720px;
+  margin: 0 auto;
+  padding-left: var(--sal);
+  padding-right: var(--sar);
+}
+
+.viewport {
+  flex: 1;
+  min-height: 0; /* damit der Inhalt scrollt, statt die Tab-Leiste zu verdrängen */
+}

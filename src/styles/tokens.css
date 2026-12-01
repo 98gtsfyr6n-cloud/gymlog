@@ -1,0 +1,27 @@
+:root {
+  color-scheme: dark;
+
+  --bg: #0b0d10;
+  --surface: #14171c;
+  --surface-2: #1c2027;
+  --border: #272c35;
+  --text: #f2f4f7;
+  --text-dim: #9aa3b2;
+  --accent: #5b8cff;
+  --on-accent: #0b0d10;
+  --success: #3ddc97;
+  --warning: #ffb020;
+  --danger: #ff5c6c;
+
+  --radius: 14px;
+  --tap: 44px; /* Mindestgröße eines Touch-Ziels */
+  --tabbar-h: 56px;
+
+  --font: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+
+  /* Safe-Area (Statusleiste, Home-Indikator); in normalen Browsern 0 */
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+  --sal: env(safe-area-inset-left, 0px);
+  --sar: env(safe-area-inset-right, 0px);
+}

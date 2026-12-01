@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Vollflächiger, deckender Hintergrund: iOS rundet die Ecken selbst. -->
+  <rect width="512" height="512" fill="#0b0d10"/>
+  <!-- Alles Weitere liegt in der mittleren 60 % (Safe-Zone für maskierte Icons). -->
+  <rect x="96" y="246" width="320" height="20" rx="10" fill="#cfdcff"/>
+  <rect x="150" y="156" width="32" height="200" rx="10" fill="#5b8cff"/>
+  <rect x="330" y="156" width="32" height="200" rx="10" fill="#5b8cff"/>
+  <rect x="112" y="196" width="28" height="120" rx="8" fill="#8fb0ff"/>
+  <rect x="372" y="196" width="28" height="120" rx="8" fill="#8fb0ff"/>
+</svg>

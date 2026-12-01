@@ -1,0 +1,32 @@
+.wrap {
+  padding: 12px 0;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.group {
+  display: flex;
+  gap: 3px;
+  padding: 3px;
+  background: var(--surface-2);
+  border-radius: 12px;
+}
+
+.segment {
+  flex: 1;
+  min-height: var(--tap);
+  padding: 0 8px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text-dim);
+  font-weight: 600;
+}
+
+.active {
+  background: var(--accent);
+  color: var(--on-accent);
+}
